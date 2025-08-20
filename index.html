@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--SEO-->
+    <meta name="robots" content="index,follow" />
+    <meta
+      name="description"
+      content="A simple Pomodoro timer for focus and study"
+    />
+    <!--SITE DESCRIPTION-->
+    <meta name="author" content="Mona GRALL" />
+    <title>Pomodoro timer - Simple focus timer</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <!--LIBRARY LINK-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <!--STYLES FILE-->
+    <link rel="stylesheet" href="public/styles.css" />
+  </head>
+  <body>
+    <!--HEADER-->
+    <header>
+      <img src="assets/bird.png" class="decor-1" alt="bird" />
+      </div>
+      <h1 class="main-title">Pomodoro</h1>
+    </header>
+    <!--MAIN-->
+    <main>
+      <div class="canvas-wrapper">
+        <canvas id="rectangle" width="400" height="200"></canvas>
+        <div class="hero">
+          <h2 class="hero-h2">Let's focus!</h2>
+          <div class="timebox">
+            <div class="time">
+              <h2 id="hours">00</h2>
+              <p>hours</p>
+            </div>
+            <div class="time">
+              <h2 id="minutes">30</h2>
+              <p>minutes</p>
+            </div>
+            <div class="time">
+              <h2 id="seconds">00</h2>
+              <p>seconds</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="controls-wrapper">
+        <div class="controls">
+          <button id="start">Start</button>
+          <button id="pause">Pause</button>
+          <button id="reset">Reset</button>
+          <button id="startBreak" style="display: none">Break</button>
+        </div>
+      </div>
+<div class="quote-container">
+  <img src="assets/quotation.png" class="quotmarks" alt="opening quote" />
+  <div id="quote" class="quote"></div>
+  <img src="assets/quotation.png" class="quotmarks2" alt="closing quote" />
+</div>
+      <audio id="tone" src="assets/tone.wav" preload="auto"></audio>
+    </main>
+    <!--FOOTER-->
+    <footer class="footer fixed-bottom">
+      <img src="assets/test2.png" class="decor-2" alt="grass" />
+    </footer>
+
+    <!--SCRIPT LIBRARY-->
+    <script src="https://unpkg.com/roughjs@4.6.6/bundled/rough.js"></script>
+    <!--SCRIPT FILE-->
+    <script src="public/script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,230 @@
+@font-face {
+  font-family: "Seasons";
+  src: url("fonts/Fontspring-DEMO-theseasons-reg.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Seasons-it";
+  src: url("fonts/Fontspring-DEMO-theseasons-it.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("fonts/Lora-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Lora-it";
+  src: url("fonts/Lora-Italic-VariableFont_wght.ttf") format("truetype");
+}
+
+/* GENERAL */
+body {
+  background-color: #ffe4e2;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* TYPOGRAPHY */
+.hero-h2 {
+  font-family: "Lora";
+  color: #e1525b;
+}
+
+#hours,
+#minutes,
+#seconds {
+  font-family: "Playfair Display";
+  color: white;
+}
+
+#rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.time p {
+  font-family: "Lora";
+  color: #e1525b;
+}
+
+/* COMPONENTS */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding-bottom: 100px;
+}
+
+.main-title {
+  font-family: "Seasons";
+  color: #e1525b;
+  margin: 1em;
+  padding: 0.5em;
+  font-size: 2em;
+}
+
+.line {
+  height: 1px;
+  background-color: #551a25;
+  width: 80%;
+  position: absolute;
+  left: 9%;
+}
+
+.canvas-wrapper {
+  position: relative;
+  width: 400px;
+  height: 200px;
+}
+
+.hero {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  max-width: 250px;
+  max-height: 150px;
+  text-align: center;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.timebox {
+  display: flex;
+  gap: 1em;
+}
+
+.time {
+  text-align: center;
+}
+
+.controls-wrapper {
+  position: relative;
+  width: 400px;
+  height: 100px;
+}
+
+.controls {
+  position: absolute;
+  z-index: 99;
+  left: 25%;
+}
+
+#start,
+#pause,
+#reset,
+#startBreak {
+  background-color: #ffe4e2;
+  text-decoration: none;
+  box-shadow: none;
+  border: 2px solid #e1525b;
+  padding: 0.5em;
+  font-family: "Lora";
+  color: #e1525b;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+#start:hover,
+#pause:hover,
+#reset:hover,
+#startBreak:hover {
+  background-color: #e1525b;
+  color: white;
+}
+#startBreak {
+  margin: 0.5em;
+  position: absolute;
+  left: 30%;
+}
+
+.quote-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 90%;
+  margin: 20px auto;
+}
+
+.quote {
+  font-family: "Lora-it", sans-serif;
+  font-size: 1em;
+  color: #551a25;
+  text-align: center;
+  flex: 1;
+  max-width: 600px;
+}
+
+.quotmarks {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  flex-shrink: 0;
+  transform: scaleX(-1);
+}
+
+.quotmarks2 {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Responsive quotation marks */
+@media (max-width: 768px) {
+  .quotmarks,
+  .quotmarks2 {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .quote {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+  .quotmarks,
+  .quotmarks2 {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .quote {
+    font-size: 0.8em;
+  }
+}
+
+
+/* IMAGES */
+.decor-1 {
+  position: absolute;
+  top: 5%;
+  left: 47%;
+  max-width: 20%;
+  max-height: 15%;
+}
+
+.decor-2 {
+  position: fixed;
+  bottom: 0%;
+  right: 0%;
+  max-width: 50%;
+  max-height: 25%;
+  object-fit: contain;
+}
